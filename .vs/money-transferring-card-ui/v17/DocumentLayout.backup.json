@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\component.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\wwwroot\\js\\component.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|c:\\users\\ahmet80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\money-transferring-card-ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87D1C5EF-EE0D-485A-800A-BDA8CB1C292B}|money-transferring-card-ui\\money-transferring-card-ui.csproj|solutionrelative:money-transferring-card-ui\\money-transferring-card-ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\Properties\\launchSettings.json",
+              "RelativeToolTip": "money-transferring-card-ui\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T13:25:09.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\app.js",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\wwwroot\\js\\app.js",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\app.js",
+              "RelativeToolTip": "money-transferring-card-ui\\wwwroot\\js\\app.js",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-20T12:43:37.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\Program.cs",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\Program.cs",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\Program.cs",
+              "RelativeToolTip": "money-transferring-card-ui\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:45:44.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "money-transferring-card-ui",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\money-transferring-card-ui.csproj",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\money-transferring-card-ui.csproj",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\money-transferring-card-ui.csproj",
+              "RelativeToolTip": "money-transferring-card-ui\\money-transferring-card-ui.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T12:47:45.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\appsettings.json",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\appsettings.json",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\appsettings.json",
+              "RelativeToolTip": "money-transferring-card-ui\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T12:44:05.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Style.css",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\Style.css",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\wwwroot\\css\\Style.css",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\Style.css",
+              "RelativeToolTip": "money-transferring-card-ui\\wwwroot\\css\\Style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-20T12:42:58.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\index.html",
+              "RelativeToolTip": "money-transferring-card-ui\\wwwroot\\index.html",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-20T12:41:55.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Component.js",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\Component.js",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\wwwroot\\js\\Component.js",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\js\\Component.js",
+              "RelativeToolTip": "money-transferring-card-ui\\wwwroot\\js\\Component.js",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAGYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-20T12:39:59.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "money-transferring-card-ui\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\AHMET80\\source\\repos\\money-transferring-card-ui\\money-transferring-card-ui\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "money-transferring-card-ui\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-20T13:26:07.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

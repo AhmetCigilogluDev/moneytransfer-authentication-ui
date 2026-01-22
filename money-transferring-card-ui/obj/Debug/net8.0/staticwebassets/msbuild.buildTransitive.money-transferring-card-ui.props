@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\money-transferring-card-ui.props" />
+</Project>

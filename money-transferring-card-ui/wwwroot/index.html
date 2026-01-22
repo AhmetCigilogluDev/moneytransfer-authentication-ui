@@ -1,0 +1,82 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Para Transferi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- transfering card-->
+
+    <div class="card">
+        <h1>Para Transferi</h1>
+
+        <label>G�nderen Hesap ID</label>
+        <input id="fromAccountId" type="number">
+
+        <label>Alan Hesap ID</label>
+        <input id="toAccountId" type="number">
+
+        <label>Tutar</label>
+        <input id="amount" type="number" step="0.01">
+
+        <label>API Base URL</label>
+        <input id="apiBaseUrl" value="https://localhost:7052">
+
+
+        <button onclick="sendTransfer()">Transfer Et</button>
+
+        <pre id="status">Haz�r.</pre>
+    </div>
+
+
+    <!-- card managament UI-->
+
+    <div class="card" id="cardComponent">
+        <h1>Card Management</h1>
+
+        <label>API Base URL</label>
+        <input id="cardApiBaseUrl" value="https://localhost:7052">
+
+        <label>User Id</label>
+        <input id="cardUserId" type="text">
+
+        <label>Account Id</label>
+        <input id="cardAccountId" type="text">
+
+        <label>Card Name</label>
+        <input id="cardName" type="text">
+
+        <label>Card Type</label>
+        <input id="cardType" type="text">
+
+        <label>Number</label>
+        <input id="cardNumber" type="text">
+
+        <label>CVV</label>
+        <input id="cardCvv" type="text">
+
+        <button id="btnCreateCard">CREATE CARD</button>
+        <button id="btnGetCardsByUser" style="margin-left:10px;">Get Cards By User</button>
+        <button id="btnDeleteCard">Delete the Card</button>
+
+        <div id="cardsList" style="margin-top:20px;"></div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="js/app.js"></script>
+    <script src="js/Component.js"></script>
+    
+
+</body>
+</html>
+
